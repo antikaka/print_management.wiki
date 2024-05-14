@@ -20,7 +20,7 @@ Adding a new product (product steps are created together with the product, becau
 https://github.com/antikaka/print_management/assets/153006189/15d8e432-eb2e-46a4-ac1c-6383aaec8bf6
 
 Adding a new order:
-* order ID gets automatically assigned once the order is created (2 last digits of year, 2 digits of month, 2 digits of day, order sequence number)
+* order ID gets automatically assigned once the order is created (2 last digits of year + 2 digits of month + 2 digits of day + order sequence number)
 * order received is todays date
 * order due is today + 3 days
 * after selecting product, fields appear to select appropriate machines for the labeled steps
